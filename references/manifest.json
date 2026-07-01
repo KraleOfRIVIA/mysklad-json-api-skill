@@ -1,0 +1,15 @@
+{
+  "source": "https://dev.moysklad.ru/doc/api/remap/1.2/",
+  "generatedAt": "2026-07-01T06:49:35.274Z",
+  "documents": 138,
+  "categories": {
+    "audit": 1,
+    "changelog": 2,
+    "core": 9,
+    "dictionaries": 53,
+    "documents": 41,
+    "notification": 5,
+    "reports": 8,
+    "workbook": 19
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoySklad Remap API"
+  short_description: "Work with MoySklad JSON API docs"
+  default_prompt: "Use $moysklad-remap-api to implement a MoySklad Remap API integration."
